@@ -20,7 +20,7 @@ import { pathToFileURL } from 'node:url'
 export const ENTRY_ID = 'dsh-sense-img'
 
 const DEFAULT_BASE_URL = 'https://token.sensenova.cn/v1/images/generations'
-const DEFAULT_MODEL = 'sensenova-u1.5-lite'
+const DEFAULT_MODEL = 'sensenova-u1.6-lite'
 const DEFAULT_PROFILE_ID = 'default'
 const DEFAULT_TIMEOUT_MS = 180_000
 const MAX_TIMEOUT_MS = 900_000

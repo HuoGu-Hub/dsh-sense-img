@@ -7,7 +7,7 @@ window.__ModuleLoader__.load({
     const ENTRY_ID = 'dsh-sense-img';
     const NS = 'settings.imageGeneration';
     const DEFAULT_BASE_URL = 'https://token.sensenova.cn/v1/images/generations';
-    const DEFAULT_MODEL = 'sensenova-u1.5-lite';
+    const DEFAULT_MODEL = 'sensenova-u1.6-lite';
     const DEFAULT_SIZE = '1024x1024';
     const DEFAULT_TIMEOUT_SECONDS = 180;
 

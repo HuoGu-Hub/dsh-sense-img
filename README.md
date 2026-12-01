@@ -1,6 +1,6 @@
 # dsh-sense-img
 
-DeepSeek Harness 生图插件：在设置里保存多个商汤生图账号，Agent 通过 `generate_image` 工具用当前账号调用 `sensenova-u1.5-lite`。
+DeepSeek Harness 生图插件：在设置里保存多个商汤生图账号，Agent 通过 `generate_image` 工具用当前账号调用 `sensenova-u1.6-lite`。
 
 原理与完整使用说明见 [docs/原理与使用.html](docs/原理与使用.html)。
 
@@ -26,7 +26,7 @@ git clone https://github.com/HuoGu-Hub/dsh-sense-img.git
 ## 使用
 
 1. 打开 **设置 → 图片生成**。
-2. 默认账号使用 `https://token.sensenova.cn/v1/images/generations` 和 `sensenova-u1.5-lite`，密钥引用为 `SENSENOVA_API_KEY`。
+2. 默认账号使用 `https://token.sensenova.cn/v1/images/generations` 和 `sensenova-u1.6-lite`，密钥引用为 `SENSENOVA_API_KEY`。
 3. 「添加账号」可新增账号并粘贴 API Key；「切换至此」把该账号设为当前账号。
 4. 对 Agent 说「画一只橘猫」，或直接调用：
 
